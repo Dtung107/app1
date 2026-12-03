@@ -1,4 +1,4 @@
-name: Build Android APK (Pydroid 3)
+name: Build Android APK (Power)
 
 on:
   push:
@@ -92,6 +92,6 @@ jobs:
       - name: 9. Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: PydroidApp-debug-apk
+          name: PowerApp-debug-apk
           path: bin/*.apk
           retention-days: 14
