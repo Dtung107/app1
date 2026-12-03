@@ -13,7 +13,7 @@ so_power = random.sample(range(1, 56), power)
 for so in so_power:
   time.sleep(1)
   # :02d giúp định dạng số có 2 chữ số (ví dụ: 05 thay vì 5)
-  print(f'                🚥 {so:02d} 🚥 ')
+  print(f'                  🚥 {so:02d} 🚥 ')
 
 # Sắp xếp bộ số từ nhỏ đến lớn và in kết quả chốt
 so_power.sort()
