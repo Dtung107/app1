@@ -1,4 +1,4 @@
-name: Build Android APK (Power)
+name: Build Android APK (power)
 
 on:
   push:
