@@ -19,8 +19,8 @@ for so in so_power:
 so_power.sort()
 day_so_chot = ' - '.join(f'{so:02d}' for so in so_power)
 
-time.sleep(1)   # # # 1 4 2 8 5 7 # # #
+time.sleep(1)     # # # 1 4 2 8 5 7 # # #
 print('       ~~~~~~~~~~~~~~~~~~~~~~~~~')
 print(f'        BỘ SỐ POWER MAY MẮN: ')
 print(f'  ✨ {day_so_chot} ✨   ')
-print('      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ')
+print('    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ')
