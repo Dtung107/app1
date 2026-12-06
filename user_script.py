@@ -1,6 +1,6 @@
 import random
 import time
-
+              # 👽 1 4 2 8 5 7 👽 #
 power = 6
 print('       THẦN TÀI VIETLOTT ĐẾN')
 print('      BẮT ĐẦU QUAY SỐ MAY MẮN')
@@ -15,7 +15,7 @@ for so in so_power:
   # :02d giúp định dạng số có 2 chữ số (ví dụ: 05 thay vì 5)
   print(f'              >= {so:02d} ✓ ')
 
-# Sắp xếp bộ số từ nhỏ đến lớn và in kết quả chốt
+# Sắp xếp bộ số từ nhỏ đến lớn và in kết quả Trúng giải ĐẶC BIỆT 
 so_power.sort()
 day_so_chot = ' - '.join(f'{so:02d}' for so in so_power)
 
@@ -23,4 +23,5 @@ time.sleep(1)
 print('      ~~~~~~~~~~~~~~~~~~~~~~~~~')
 print(f'        BỘ SỐ POWER MAY MẮN: ')
 print(f'  🚥 {day_so_chot} 🚥   ')
+            #=1 4 2 8 5 7 #
 print('  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ')
