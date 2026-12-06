@@ -1,13 +1,13 @@
 [app]
 
 # (str) Title of your application
-title = PydroidApp
+title = PowerApp
 
 # (str) Package name
-package.name = pydroid_app
+package.name = power_app
 
 # (str) Package domain (needed for android/ios packaging)
-package.domain = org.pydroid
+package.domain = org.power.app
 
 # (str) Source code where the main.py lives
 source.dir = .
