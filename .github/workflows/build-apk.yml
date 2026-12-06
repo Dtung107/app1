@@ -1,4 +1,4 @@
-name: Build Android APK (Power)
+name: Build Android APK (Pydroid 3)
 
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           python-version: '3.10'
 
       - name: 3. Set up Java JDK 17
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
@@ -92,6 +92,6 @@ jobs:
       - name: 9. Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Power-apk
+          name: PydroidApp-debug-apk
           path: bin/*.apk
           retention-days: 14
